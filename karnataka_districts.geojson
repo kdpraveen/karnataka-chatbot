@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"DISTRICT": "Bengaluru Urban"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.35, 13.1],[77.75, 13.1],[77.75, 12.75],[77.35, 12.75],[77.35, 13.1]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {"DISTRICT": "Mysuru"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.5, 12.5],[76.9, 12.5],[76.9, 12.1],[76.5, 12.1],[76.5, 12.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {"DISTRICT": "Belagavi"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[74.3, 16.2],[74.9, 16.2],[74.9, 15.6],[74.3, 15.6],[74.3, 16.2]]]
+      }
+    }
+  ]
+}
